@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TECH NOVA | دنیای فناوری</title>
+<style>
+:root{--bg:#07111f;--panel:#101f33;--blue:#36a3ff;--cyan:#4de0d0;--text:#edf5ff;--muted:#a9bad0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#12365a 0,transparent 34%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18;position:sticky;top:0;background:#07111feF;backdrop-filter:blur(10px)}
+.logo{font-size:23px;font-weight:bold;letter-spacing:1px;color:var(--cyan)}nav a{color:var(--muted);text-decoration:none;margin:0 10px;font-size:14px}
+main{max-width:1100px;margin:auto;padding:45px 22px}.hero{padding:45px 0 55px}.tag{color:var(--cyan);font-size:14px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.35;margin:10px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);max-width:650px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#03101d;padding:10px 20px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px}
+h2{font-size:26px;margin:20px 0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.filters button,.search{background:var(--panel);border:1px solid #29415d;color:var(--text);padding:9px 14px;border-radius:10px}.filters button.active{background:#1d6090}
+.search{width:100%;margin:12px 0 22px;outline:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:linear-gradient(145deg,#132943,#0d1a2b);border:1px solid #29415d;border-radius:17px;padding:20px}.emoji{font-size:30px}.card h3{margin:8px 0}.card p{color:var(--muted);font-size:14px}.pill{font-size:12px;color:var(--cyan)}
+section{margin:38px 0}.feature{background:linear-gradient(120deg,#102d4b,#102035);padding:25px;border-radius:18px;border:1px solid #29415d}footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #ffffff18;font-size:13px}
+@media(max-width:600px){nav{display:none}.hero{padding-top:25px}}
+</style>
+</head>
+<body>
+<header><div class="logo">TECH NOVA</div><nav><a href="#news">مطالب</a><a href="#ai">هوش مصنوعی</a><a href="#learn">آموزش</a><a href="#about">درباره ما</a></nav></header>
+<main>
+<section class="hero"><div class="tag">● آینده همین‌جاست</div><h1>به دنیای <span>فناوری</span><br>خوش اومدی!</h1><p>اینجا درباره تکنولوژی، هوش مصنوعی، گجت‌ها، بازی‌ها و امنیت دیجیتال ساده و جذاب یاد می‌گیری.</p><a class="btn" href="#news">شروع گشت‌وگذار</a></section>
+<section id="news"><h2>مطالب فناوری</h2><input id="search" class="search" placeholder="جست‌وجو در مطالب..."><div class="filters"><button class="active" data-cat="all">همه</button><button data-cat="ai">هوش مصنوعی</button><button data-cat="mobile">موبایل و گجت</button><button data-cat="gaming">بازی</button><button data-cat="security">امنیت</button></div>
+<div class="grid" id="cards">
+<article class="card" data-cat="ai"><div class="emoji">🤖</div><span class="pill">هوش مصنوعی</span><h3>هوش مصنوعی چطور کار می‌کند؟</h3><p>با مفهوم یادگیری ماشین و دستیارهای هوشمند به زبان ساده آشنا شو.</p></article>
+<article class="card" data-cat="mobile"><div class="emoji">📱</div><span class="pill">موبایل و گجت</span><h3>گوشی هوشمند؛ بیشتر از یک تلفن</h3><p>حسگرها، پردازنده و نرم‌افزار چطور تجربه روزانه ما را می‌سازند؟</p></article>
+<article class="card" data-cat="gaming"><div class="emoji">🎮</div><span class="pill">بازی</span><h3>پشت صحنه بازی‌های ویدیویی</h3><p>از طراحی مرحله تا گرافیک سه‌بعدی؛ نگاهی به دنیای ساخت بازی.</p></article>
+<article class="card" data-cat="security"><div class="emoji">🛡️</div><span class="pill">امنیت دیجیتال</span><h3>چطور آنلاین امن‌تر بمانیم؟</h3><p>رمز قوی، تأیید دومرحله‌ای و شناخت پیام‌های مشکوک را یاد بگیر.</p></article>
+</div></section>
+<section id="ai" class="feature"><h2>✨ هوش مصنوعی</h2><p>هوش مصنوعی به رایانه‌ها کمک می‌کند از داده‌ها الگو پیدا کنند و کارهایی مثل تشخیص تصویر، ترجمه و پاسخ‌گویی را انجام دهند. همیشه پاسخ‌های ابزارهای هوشمند را بررسی کن.</p></section>
+<section id="learn"><h2>مسیر یادگیری</h2><div class="grid"><div class="card"><div class="emoji">💻</div><h3>مبانی کامپیوتر</h3><p>با سخت‌افزار، نرم‌افزار و اینترنت آشنا شو.</p></div><div class="card"><div class="emoji">🌐</div><h3>ساخت وب‌سایت</h3><p>HTML و CSS پایه‌های ساخت صفحات وب هستند.</p></div><div class="card"><div class="emoji">🔐</div><h3>امنیت مسئولانه</h3><p>از حساب‌ها و اطلاعات شخصی خودت محافظت کن.</p></div></div></section>
+<section id="about"><h2>درباره TECH NOVA</h2><p>یک وب‌سایت آموزشی فارسی برای علاقه‌مندان به دنیای فناوری.</p></section>
+</main><footer>© 2026 TECH NOVA — ساخته‌شده برای علاقه‌مندان فناوری</footer>
+<script>
+const buttons=[...document.querySelectorAll('.filters button')], cards=[...document.querySelectorAll('.card[data-cat]')], search=document.getElementById('search');let cat='all';
+function update(){const q=search.value.trim().toLowerCase();cards.forEach(c=>{c.hidden=!(cat==='all'||c.dataset.cat===cat)||!c.innerText.toLowerCase().includes(q)})}
+buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.cat;update()}));search.addEventListener('input',update);
+</script>
+</body></html>
